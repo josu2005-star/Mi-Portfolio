@@ -542,6 +542,8 @@ img { max-width: 100%; display: block; }
 .bg-megamaquinas { background: #0D2B4E; }
 .bg-matambre { background: #17120F; }
 .bg-pollos { background: #16100B; }
+.bg-fontana { background: #2A4A98; }
+.bg-ambition { background: #15100D; }
 
 .live-embed {
   display: block;
